@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "paciente_id": 1,
+        "medico_id": 2,
+        "fecha_ingreso": "2026-07-01",
+        "diagnostico": "Neumonía",
+        "habitacion": 101,
+        "estado": "Activa"
+    },
+    {
+        "id": 2,
+        "paciente_id": 2,
+        "medico_id": 1,
+        "fecha_ingreso": "2026-07-02",
+        "diagnostico": "Arritmia cardíaca",
+        "habitacion": 102,
+        "estado": "Alta"
+    },
+    {
+        "id": 3,
+        "paciente_id": 3,
+        "medico_id": 4,
+        "fecha_ingreso": "2026-07-03",
+        "diagnostico": "Fractura de fémur",
+        "habitacion": 103,
+        "estado": "Activa"
+    },
+    {
+        "id": 4,
+        "paciente_id": 4,
+        "medico_id": 3,
+        "fecha_ingreso": "2026-07-04",
+        "diagnostico": "Bronquiolitis",
+        "habitacion": 104,
+        "estado": "Observación"
+    },
+    {
+        "id": 5,
+        "paciente_id": 5,
+        "medico_id": 5,
+        "fecha_ingreso": "2026-07-05",
+        "diagnostico": "Accidente cerebrovascular",
+        "habitacion": 105,
+        "estado": "Activa"
+    },
+    {
+        "id": 6,
+        "paciente_id": 6,
+        "medico_id": 9,
+        "fecha_ingreso": "2026-07-06",
+        "diagnostico": "Control postoperatorio",
+        "habitacion": 106,
+        "estado": "Alta"
+    },
+    {
+        "id": 7,
+        "paciente_id": 7,
+        "medico_id": 6,
+        "fecha_ingreso": "2026-07-07",
+        "diagnostico": "Apendicitis",
+        "habitacion": 107,
+        "estado": "Activa"
+    },
+    {
+        "id": 8,
+        "paciente_id": 8,
+        "medico_id": 7,
+        "fecha_ingreso": "2026-07-08",
+        "diagnostico": "Dermatitis",
+        "habitacion": 108,
+        "estado": "Observación"
+    },
+    {
+        "id": 9,
+        "paciente_id": 9,
+        "medico_id": 8,
+        "fecha_ingreso": "2026-07-09",
+        "diagnostico": "EPOC",
+        "habitacion": 109,
+        "estado": "Activa"
+    },
+    {
+        "id": 10,
+        "paciente_id": 10,
+        "medico_id": 10,
+        "fecha_ingreso": "2026-07-10",
+        "diagnostico": "Cataratas",
+        "habitacion": 110,
+        "estado": "Alta"
+    }
+]

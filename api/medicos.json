@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "matricula": "MP1001",
+        "nombre": "Laura",
+        "apellido": "Benítez",
+        "especialidad": "Cardiología",
+        "telefono": "3515111111"
+    },
+    {
+        "id": 2,
+        "matricula": "MP1002",
+        "nombre": "Fernando",
+        "apellido": "Morales",
+        "especialidad": "Clínica Médica",
+        "telefono": "3515222222"
+    },
+    {
+        "id": 3,
+        "matricula": "MP1003",
+        "nombre": "Ana",
+        "apellido": "Suárez",
+        "especialidad": "Pediatría",
+        "telefono": "3515333333"
+    },
+    {
+        "id": 4,
+        "matricula": "MP1004",
+        "nombre": "Ricardo",
+        "apellido": "Domínguez",
+        "especialidad": "Traumatología",
+        "telefono": "3515444444"
+    },
+    {
+        "id": 5,
+        "matricula": "MP1005",
+        "nombre": "Gabriela",
+        "apellido": "Herrera",
+        "especialidad": "Neurología",
+        "telefono": "3515555555"
+    },
+    {
+        "id": 6,
+        "matricula": "MP1006",
+        "nombre": "Javier",
+        "apellido": "Navarro",
+        "especialidad": "Cirugía General",
+        "telefono": "3515666666"
+    },
+    {
+        "id": 7,
+        "matricula": "MP1007",
+        "nombre": "Paula",
+        "apellido": "Silva",
+        "especialidad": "Dermatología",
+        "telefono": "3515777777"
+    },
+    {
+        "id": 8,
+        "matricula": "MP1008",
+        "nombre": "Martín",
+        "apellido": "Acosta",
+        "especialidad": "Neumonología",
+        "telefono": "3515888888"
+    },
+    {
+        "id": 9,
+        "matricula": "MP1009",
+        "nombre": "Carolina",
+        "apellido": "Vega",
+        "especialidad": "Ginecología",
+        "telefono": "3515999999"
+    },
+    {
+        "id": 10,
+        "matricula": "MP1010",
+        "nombre": "Hugo",
+        "apellido": "Ortega",
+        "especialidad": "Oftalmología",
+        "telefono": "3515000000"
+    }
+]

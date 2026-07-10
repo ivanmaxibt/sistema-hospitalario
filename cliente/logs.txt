@@ -1,0 +1,14 @@
+09/07/2026 21:03:46 | admin | Alta Paciente
+09/07/2026 21:03:59 | admin | Eliminar Paciente
+09/07/2026 21:19:07 | admin | Alta Paciente
+09/07/2026 21:20:48 | admin | Modificar Paciente
+09/07/2026 21:21:17 | admin | Eliminar Paciente
+09/07/2026 21:25:27 | admin | Alta Medico
+09/07/2026 21:26:02 | admin | Modificar Medico
+09/07/2026 21:26:14 | admin | Eliminar Medico
+09/07/2026 21:31:16 | admin | Alta Medico
+09/07/2026 21:32:15 | admin | Alta Paciente
+09/07/2026 21:33:55 | admin | Alta Internación
+09/07/2026 21:34:30 | admin | Eliminar Internacion
+09/07/2026 21:34:40 | admin | Eliminar Paciente
+09/07/2026 21:34:51 | admin | Eliminar Medico

@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "dni": "30111222",
+        "nombre": "Juan",
+        "apellido": "Pérez",
+        "edad": 45,
+        "telefono": "3514123456",
+        "obra_social": "OSDE"
+    },
+    {
+        "id": 2,
+        "dni": "28999887",
+        "nombre": "María",
+        "apellido": "Gómez",
+        "edad": 38,
+        "telefono": "3514234567",
+        "obra_social": "Swiss Medical"
+    },
+    {
+        "id": 3,
+        "dni": "33444555",
+        "nombre": "Carlos",
+        "apellido": "López",
+        "edad": 52,
+        "telefono": "3514345678",
+        "obra_social": "Apross"
+    },
+    {
+        "id": 4,
+        "dni": "35666777",
+        "nombre": "Lucía",
+        "apellido": "Fernández",
+        "edad": 29,
+        "telefono": "3514456789",
+        "obra_social": "PAMI"
+    },
+    {
+        "id": 5,
+        "dni": "27888111",
+        "nombre": "Diego",
+        "apellido": "Martínez",
+        "edad": 60,
+        "telefono": "3514567890",
+        "obra_social": "OSDE"
+    },
+    {
+        "id": 6,
+        "dni": "40123456",
+        "nombre": "Sofía",
+        "apellido": "Romero",
+        "edad": 25,
+        "telefono": "3514678901",
+        "obra_social": "Jerárquicos Salud"
+    },
+    {
+        "id": 7,
+        "dni": "31222333",
+        "nombre": "Pedro",
+        "apellido": "Sosa",
+        "edad": 48,
+        "telefono": "3514789012",
+        "obra_social": "Federada Salud"
+    },
+    {
+        "id": 8,
+        "dni": "38999111",
+        "nombre": "Valeria",
+        "apellido": "Castro",
+        "edad": 34,
+        "telefono": "3514890123",
+        "obra_social": "Sancor Salud"
+    },
+    {
+        "id": 9,
+        "dni": "26777444",
+        "nombre": "Miguel",
+        "apellido": "Torres",
+        "edad": 67,
+        "telefono": "3514901234",
+        "obra_social": "PAMI"
+    },
+    {
+        "id": 10,
+        "dni": "37777123",
+        "nombre": "Camila",
+        "apellido": "Ruiz",
+        "edad": 31,
+        "telefono": "3514012345",
+        "obra_social": "OSPE"
+    }
+]
